@@ -1,0 +1,73 @@
+{
+  "season": 2025,
+  "league": "Primera División (Uruguay)",
+  "updated": "2025-10-06T18:00:00-03:00",
+  "table": [
+    {
+      "teamId": 1,
+      "name": "Peñarol",
+      "logo": "https://tu-dominio/escudos/penarol.png",
+      "played": 10,
+      "win": 7,
+      "draw": 2,
+      "loss": 1,
+      "gf": 18,
+      "gc": 7,
+      "dg": 11,
+      "pts": 23
+    },
+    {
+      "teamId": 2,
+      "name": "Nacional",
+      "logo": "https://tu-dominio/escudos/nacional.png",
+      "played": 10,
+      "win": 6,
+      "draw": 3,
+      "loss": 1,
+      "gf": 17,
+      "gc": 8,
+      "dg": 9,
+      "pts": 21
+    },
+    {
+      "teamId": 3,
+      "name": "Defensor",
+      "logo": "https://tu-dominio/escudos/defensor.png",
+      "played": 10,
+      "win": 5,
+      "draw": 3,
+      "loss": 2,
+      "gf": 15,
+      "gc": 10,
+      "dg": 5,
+      "pts": 18
+    },
+    {
+      "teamId": 4,
+      "name": "Danubio",
+      "logo": "https://tu-dominio/escudos/danubio.png",
+      "played": 10,
+      "win": 4,
+      "draw": 4,
+      "loss": 2,
+      "gf": 12,
+      "gc": 9,
+      "dg": 3,
+      "pts": 16
+    },
+    {
+      "teamId": 5,
+      "name": "Liverpool",
+      "logo": "https://tu-dominio/escudos/liverpool.png",
+      "played": 10,
+      "win": 4,
+      "draw": 3,
+      "loss": 3,
+      "gf": 14,
+      "gc": 12,
+      "dg": 2,
+      "pts": 15
+    }
+    // ...agregá todos los equipos con sus números reales
+  ]
+}
